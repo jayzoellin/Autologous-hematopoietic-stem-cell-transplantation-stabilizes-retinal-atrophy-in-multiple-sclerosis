@@ -1,6 +1,6 @@
-# Code repository for the Manuscript: Autologous hematopoietic stem cell transplantation stabilizes retinal atrophy in multiple sclerosis
+# Code repository for the Manuscript: Autologous hematopoietic stem cell transplantation stabilizes retinal atrophy in multiple sclerosis (https://doi.org/10.1093/braincomms/fcag336)
 
-This repository contains the R code used for the main statistical analyses, sensitivity analyses, summary tables, and figures for the manuscript.
+This repository contains the R code used for the main statistical analyses, sensitivity analyses, summary tables, and figures for the manuscript (https://doi.org/10.1093/braincomms/fcag336).
 
 The repository is intentionally code-only. Raw clinical and imaging datasets are not included because they contain sensitive or potentially identifiable patient-level information. Before public sharing, local paths and potentially identifying file locations were removed, and the scripts were converted to use repository-relative paths.
 
